@@ -1,6 +1,14 @@
+```
+#include "WordFrequency.h"
+#include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "input.h"
+#include "pointerCheck.h"
+#include "list.h"
 
-
-define BUF_SIZE 16
+#define BUF_SIZE 16
 
 char *WordFrequencyFunc(const char *input)
 {
@@ -71,3 +79,4 @@ char *WordFrequencyFunc(const char *input)
     ListFree(&countedList);
     return resultString;
 }
+```
