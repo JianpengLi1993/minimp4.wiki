@@ -1,6 +1,6 @@
 
 
-#define BUF_SIZE 16
+define BUF_SIZE 16
 
 char *WordFrequencyFunc(const char *input)
 {
